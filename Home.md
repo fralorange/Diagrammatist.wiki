@@ -1,1 +1,1 @@
-# Diagrammatist wiki
+Welcome to Diagrammatist Wiki!
