@@ -19,7 +19,7 @@ Diagrammatist has a structured interface consisting of 5 main windows (plus 1 hi
 ## **Object Explorer**  
 - Shows hierarchical structure of elements in the diagram.
 
-## ⚙**Properties Window**  
+## **Properties Window**  
 - Allows editing properties of selected objects.
 
 ---
