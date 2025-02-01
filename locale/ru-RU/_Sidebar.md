@@ -5,9 +5,9 @@
 ---
 
 ##  Навигация
-- [Установка](https://github.com/fralorange/Diagrammatist/wiki/Installation-ru-RU.md)
-- [Возможности](https://github.com/fralorange/Diagrammatist/wiki/Features-ru-RU.md)
-- [Интерфейс](https://github.com/fralorange/Diagrammatist/wiki/UI-ru-RU.md)
-- [Фигуры и инструменты](https://github.com/fralorange/Diagrammatist/wiki/Shapes-ru-RU.md)
-- [Настройки](https://github.com/fralorange/Diagrammatist/wiki/Settings-ru-RU.md)
-- [Горячие клавиши](https://github.com/fralorange/Diagrammatist/wiki/Shortcuts-ru-RU.md)
+- [Установка](https://github.com/fralorange/Diagrammatist/wiki/Installation-ru-RU)
+- [Возможности](https://github.com/fralorange/Diagrammatist/wiki/Features-ru-RU)
+- [Интерфейс](https://github.com/fralorange/Diagrammatist/wiki/UI-ru-RU)
+- [Фигуры и инструменты](https://github.com/fralorange/Diagrammatist/wiki/Shapes-ru-RU)
+- [Настройки](https://github.com/fralorange/Diagrammatist/wiki/Settings-ru-RU)
+- [Горячие клавиши](https://github.com/fralorange/Diagrammatist/wiki/Shortcuts-ru-RU)
