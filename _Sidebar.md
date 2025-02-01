@@ -1,10 +1,10 @@
 ## Language
-- [English](Home.md)
-- [Русский](Home-ru.md)
+- [English](github.com/fralorange/Diagrammatist/wiki/Home)
+- [Русский](github.com/fralorange/Diagrammatist/wiki/Home-ru-RU)
 
 ---
 
-##  Navigation | Навигация
+##  Navigation
 - [Installation](Installation.md)
 - [Features](Features.md)
 - [UI Overview](UI.md)
