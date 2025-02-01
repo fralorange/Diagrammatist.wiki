@@ -1,6 +1,6 @@
 ## Language
-- [English](github.com/fralorange/Diagrammatist/wiki/Home)
-- [Русский](github.com/fralorange/Diagrammatist/wiki/Home-ru-RU)
+- [English](https://github.com/fralorange/Diagrammatist/wiki/Home)
+- [Русский](https://github.com/fralorange/Diagrammatist/wiki/Home-ru-RU)
 
 ---
 
