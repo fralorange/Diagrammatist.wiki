@@ -12,7 +12,6 @@ Diagrammatist provides several settings for customization.
 
 ## **Grid & Snap Settings**  
 - Show/Hide grid  
-- Enable/Disable snap-to-grid  
 
 ## **Mouse & Interaction**  
 - Enable/Disable pan mode  
