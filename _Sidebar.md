@@ -5,9 +5,9 @@
 ---
 
 ##  Navigation
-- [Installation](Installation.md)
-- [Features](Features.md)
-- [UI Overview](UI.md)
-- [Shapes & Tools](Shapes.md)
-- [Settings](Settings.md)
-- [Shortcuts](Shortcuts.md)
+- [Installation](https://github.com/fralorange/Diagrammatist/wiki/Installation.md)
+- [Features](https://github.com/fralorange/Diagrammatist/wiki/Features.md)
+- [UI Overview](https://github.com/fralorange/Diagrammatist/wiki/UI.md)
+- [Shapes & Tools](https://github.com/fralorange/Diagrammatist/wiki/Shapes.md)
+- [Settings](https://github.com/fralorange/Diagrammatist/wiki/Settings.md)
+- [Shortcuts](https://github.com/fralorange/Diagrammatist/wiki/Shortcuts.md)
