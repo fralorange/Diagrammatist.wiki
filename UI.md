@@ -24,4 +24,4 @@ Diagrammatist has a structured interface consisting of 5 main windows (plus 1 hi
 
 ---
 **Example UI Screenshot:**  
-![Diagrammatist UI](https://github.com/fralorange/Diagrammatist/tree/master/docs/wiki/images/interface_en.png)
+![Diagrammatist UI](https://raw.githubusercontent.com/fralorange/Diagrammatist/refs/heads/master/docs/wiki/images/interface_en.png)

@@ -24,4 +24,4 @@ Diagrammatist имеет структурированный интерфейс, 
 
 ---
 **Снимок экрана пользовательского интерфейса:**  
-![Diagrammatist UI](https://github.com/fralorange/Diagrammatist/tree/master/docs/wiki/images/interface_ru.png)
+![Diagrammatist UI](https://raw.githubusercontent.com/fralorange/Diagrammatist/refs/heads/master/docs/wiki/images/interface_ru.png)
