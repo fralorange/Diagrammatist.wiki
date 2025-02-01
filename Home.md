@@ -8,7 +8,5 @@ Diagrammatist is an intuitive diagram editing tool for easy chart design.
 - Light and dark theme options.
 - Supports both Russian and English languages.
 
-Switch Language: [Russian](Home-ru.md) | [English](Home.md)
-
 ## Screenshots
 ![Diagrammatist Interface](docs/wiki/images/interface_en.png) 
