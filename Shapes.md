@@ -17,7 +17,7 @@
 - Decision Block  
 - Connector  
 - Preparation Block  
-- Document Block  
+- Predefined Process Block
 
 ## **Special Tools**  
 - **Data Flow Elements**  
