@@ -1,27 +1,37 @@
-# UI Overview
+# User Interface Overview
 
-Diagrammatist has a structured interface consisting of 5 main windows (plus 1 hidden window).
+**Diagrammatist** has a structured and feature-rich interface consisting of five main windows, plus one hidden window, and additional panels and menus that provide ease of use.
 
 ## **Toolbar**  
-- Clipboard (Paste, copy, cut and duplicate).
-- Mode switching (Selection / Pan).
+- **Clipboard**: Insert, copy, cut, and duplicate objects.  
+- **Mode Switching**: Selection and panning modes for navigating the canvas.
 
 ## **Toolbox**  
-- Collection of available shapes and tools.
+- A collection of available shapes and tools for creating and editing diagrams.
 
 ## **Diagram Editor**  
-- Main workspace where diagrams are created.
-- Grid system for alignment.
+- The main workspace where users create and edit diagrams.  
+- **Grid System**: For aligning objects and improving the accuracy of shape placement.
 
-## **Diagram List** (Visible only if diagrams exist)  
-- Displays a list of opened diagrams.
+## **Diagram List** (Visible only when diagrams are present)  
+- Displays a list of open diagrams for quick navigation and switching between them.
 
 ## **Object Explorer**  
-- Shows hierarchical structure of elements in the diagram.
+- Shows the hierarchical structure of all elements on the current diagram, making it easier to find and manage objects.
 
 ## **Properties Window**  
-- Allows editing properties of selected objects.
+- Allows editing of properties for selected objects such as size, color, font, and other parameters.
 
 ---
-**Example UI Screenshot:**  
-![Diagrammatist UI](https://raw.githubusercontent.com/fralorange/Diagrammatist/refs/heads/master/docs/wiki/images/interface_en.png)
+
+## **Additional Panels and Menus**  
+
+### **Menu**  
+- **Diagram/Canvas Editing**: Provides tools for working with the canvas, such as background settings, resizing, and changing the diagram type.  
+- **Settings Panel**: Includes various options like theme selection (light, dark, system), interface language, grid settings, and more.  
+- **Simulator Panel**: Enables testing and validating created diagrams, with support for validators and warnings for errors in diagrams.
+
+---
+
+**Screenshot of the User Interface:**  
+![Diagrammatist UI](https://raw.githubusercontent.com/fralorange/Diagrammatist/refs/heads/master/docs/wiki/images/interface_ru.png)

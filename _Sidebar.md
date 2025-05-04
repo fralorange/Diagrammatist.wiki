@@ -11,3 +11,4 @@
 - [Shapes & Tools](https://github.com/fralorange/Diagrammatist/wiki/Shapes)
 - [Settings](https://github.com/fralorange/Diagrammatist/wiki/Settings)
 - [Shortcuts](https://github.com/fralorange/Diagrammatist/wiki/Shortcuts)
+- [Simulator](https://github.com/fralorange/Diagrammatist/wiki/Simulator)

@@ -11,3 +11,4 @@
 - [Фигуры и инструменты](https://github.com/fralorange/Diagrammatist/wiki/Shapes-ru-RU)
 - [Настройки](https://github.com/fralorange/Diagrammatist/wiki/Settings-ru-RU)
 - [Горячие клавиши](https://github.com/fralorange/Diagrammatist/wiki/Shortcuts-ru-RU)
+- [Симулятор](https://github.com/fralorange/Diagrammatist/wiki/Simulator-ru-RU)

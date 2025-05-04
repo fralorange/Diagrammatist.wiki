@@ -1,18 +1,9 @@
-# Settings
+### **Settings**  
+#### **General Settings**  
+- **Grid**: Enable/disable grid on the canvas.  
+- **Theme**: Select system, dark, or light theme for the interface.  
+- **Language**: Choose the interface language (Russian or English).  
 
-Diagrammatist provides several settings for customization.
-
-## **Theme Selection**  
-- Light Theme  
-- Dark Theme  
-
-## **Language Selection**  
-- English  
-- Russian  
-
-## **Grid & Snap Settings**  
-- Show/Hide grid  
-
-## **Mouse & Interaction**  
-- Enable/Disable pan mode  
-- Adjust zoom.  
+#### **Interface Settings**  
+- **Invert Grid Snapping**: A feature that inverts grid snapping when the **Alt** key is pressed.  
+- **Warning on Diagram Type Change**: Enables or disables a warning when changing the diagram type.
